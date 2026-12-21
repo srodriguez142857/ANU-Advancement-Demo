@@ -1,0 +1,101 @@
+constituent_id,lifetime_giving_amt,largest_gift_amt,num_gifts,years_since_last_gift,consecutive_years_giving,giving_trend_3yr,events_attended_3yr,attended_reunion_5yr,volunteer_roles,email_open_rate_12m,linked_major_donors,board_or_committee,spouse_alumni,seifa_decile,senior_executive_flag,business_owner_flag,honours_awards_count,age,years_since_graduation,degree_level,num_anu_degrees,college,state,country_australia_flag,made_major_gift_3yr
+C100001,0,0,0,99,0,0.0,0,1,2,0.32,2,0,0,0,0,0,1,68,44,Honours,2,Arts & Social Sciences,Overseas,0,0
+C100002,0,0,0,99,0,0.0,0,0,0,0.22,0,0,0,9,0,0,1,68,43,Masters,2,Business & Economics,ACT,1,0
+C100003,1010,590,5,0,3,1.63,1,1,0,0.43,0,0,0,6,0,0,0,54,30,Bachelor,2,Business & Economics,Other AU,1,0
+C100004,10980,7420,5,3,0,1.31,0,0,0,0.27,0,0,0,7,0,0,2,78,50,Bachelor,1,Business & Economics,Other AU,1,0
+C100005,0,0,0,99,0,0.0,1,0,0,0.6,0,0,0,9,0,0,3,63,40,Bachelor,1,Business & Economics,Other AU,1,0
+C100006,2590,1710,3,7,0,0.16,1,0,0,0.0,0,0,1,5,1,0,1,59,32,Bachelor,1,Science & Engineering,ACT,1,0
+C100007,0,0,0,99,0,0.0,2,1,0,0.34,0,0,0,1,0,0,2,56,30,Bachelor,2,Health & Medicine,NSW,1,0
+C100008,3360,690,13,4,0,1.6,2,1,0,0.53,0,1,0,3,0,0,0,45,23,Bachelor,1,Law,Other AU,1,0
+C100009,0,0,0,99,0,0.0,1,1,0,0.43,0,1,1,4,1,0,0,60,34,Masters,1,Science & Engineering,Other AU,1,0
+C100010,930,770,3,1,2,1.72,3,1,0,0.38,0,0,0,4,0,0,1,61,37,Honours,2,Arts & Social Sciences,NSW,1,0
+C100011,1630,1420,2,2,0,1.52,2,0,0,0.21,0,0,0,9,0,0,3,59,32,PhD,1,Health & Medicine,NSW,1,0
+C100012,5940,4510,3,2,0,0.96,0,1,2,0.17,1,1,0,10,0,1,3,29,1,Masters,1,Business & Economics,ACT,1,1
+C100013,0,0,0,99,0,0.0,1,1,0,0.01,0,0,1,5,0,0,0,42,15,Masters,2,Law,ACT,1,0
+C100014,16680,3880,12,1,7,1.79,0,1,1,0.57,1,0,0,4,0,0,1,41,12,Bachelor,1,Arts & Social Sciences,NSW,1,0
+C100015,0,0,0,99,0,0.0,0,0,0,0.0,1,0,1,5,0,0,0,68,43,Bachelor,2,Law,ACT,1,0
+C100016,19830,6730,7,2,0,0.82,2,1,0,0.4,3,1,1,3,0,0,1,54,30,Bachelor,1,Science & Engineering,Other AU,1,1
+C100017,1210,960,2,2,0,2.55,1,0,0,0.36,0,0,0,8,0,0,0,31,9,Bachelor,2,Business & Economics,ACT,1,0
+C100018,0,0,0,99,0,0.0,1,0,0,0.0,0,0,0,5,0,0,0,44,16,Bachelor,1,Health & Medicine,ACT,1,0
+C100019,0,0,0,99,0,0.0,0,0,1,0.16,0,0,0,2,0,0,0,79,50,Masters,2,Arts & Social Sciences,VIC,1,0
+C100020,4610,2020,5,1,1,0.86,1,1,0,0.42,2,0,0,10,0,0,0,66,44,Bachelor,1,Arts & Social Sciences,NSW,1,0
+C100021,860,690,2,7,0,0.7,0,0,0,0.1,0,0,0,8,0,0,0,45,21,Bachelor,1,Science & Engineering,NSW,1,0
+C100022,900,740,2,5,0,0.53,1,0,0,0.0,0,0,0,0,1,0,0,78,49,Masters,1,Law,Overseas,0,0
+C100023,4330,2080,5,4,0,1.24,2,0,0,0.39,0,0,0,5,0,0,1,39,15,Bachelor,1,Law,ACT,1,0
+C100024,33300,12180,8,4,0,1.75,1,1,1,0.67,1,1,0,1,0,0,0,77,54,PhD,1,Arts & Social Sciences,ACT,1,1
+C100025,3010,1280,10,1,3,1.44,4,1,1,0.37,2,1,0,1,0,0,3,36,10,Masters,1,Arts & Social Sciences,Other AU,1,1
+C100026,0,0,0,99,0,0.0,2,0,0,0.35,0,0,0,8,0,0,0,32,8,Bachelor,1,Health & Medicine,Other AU,1,0
+C100027,1630,1090,5,1,0,1.21,1,0,1,0.55,0,1,1,7,1,0,0,30,2,Bachelor,1,Business & Economics,Other AU,1,0
+C100028,0,0,0,99,0,0.0,1,1,1,0.29,0,1,1,10,1,0,0,42,17,Bachelor,1,Science & Engineering,NSW,1,0
+C100029,980,550,5,2,0,0.64,1,1,0,0.28,0,0,0,8,0,0,3,56,29,Bachelor,1,Science & Engineering,NSW,1,0
+C100030,9180,7680,2,5,0,0.31,3,1,0,0.28,0,0,0,9,1,0,1,80,54,Bachelor,1,Arts & Social Sciences,NSW,1,0
+C100031,21670,6260,9,1,2,2.06,3,1,2,0.58,0,0,0,7,0,1,0,58,34,Bachelor,1,Health & Medicine,NSW,1,1
+C100032,0,0,0,99,0,0.0,0,0,0,0.37,0,0,0,1,0,0,0,42,16,Bachelor,3,Science & Engineering,ACT,1,0
+C100033,0,0,0,99,0,0.0,0,0,1,0.31,1,1,1,4,0,0,2,35,12,Masters,1,Health & Medicine,Other AU,1,0
+C100034,5560,3290,4,2,0,1.16,3,1,0,0.5,1,0,0,8,0,0,3,71,48,Bachelor,3,Science & Engineering,ACT,1,1
+C100035,3900,2990,2,10,0,1.02,1,1,2,0.0,0,0,0,2,0,0,2,74,52,Bachelor,2,Health & Medicine,ACT,1,0
+C100036,7100,5180,3,5,0,1.45,0,0,0,0.23,0,0,0,6,0,0,3,71,49,Masters,1,Arts & Social Sciences,Other AU,1,0
+C100037,0,0,0,99,0,0.0,0,0,0,0.05,0,0,1,2,0,0,3,77,48,Bachelor,1,Business & Economics,VIC,1,0
+C100038,2100,660,8,1,4,1.14,0,1,2,0.27,0,0,0,5,0,0,0,62,39,Bachelor,1,Law,ACT,1,0
+C100039,0,0,0,99,0,0.0,3,1,0,0.26,0,0,1,3,0,0,0,42,19,Masters,2,Science & Engineering,ACT,1,0
+C100040,1210,720,4,7,0,0.58,0,0,0,0.0,0,0,0,2,0,0,0,64,42,Masters,1,Science & Engineering,NSW,1,0
+C100041,0,0,0,99,0,0.0,0,0,0,0.3,1,0,1,3,0,0,2,71,45,Masters,1,Health & Medicine,VIC,1,0
+C100042,0,0,0,99,0,0.0,0,0,0,0.16,0,0,0,6,0,0,0,40,17,Bachelor,1,Business & Economics,ACT,1,0
+C100043,5800,2430,5,5,0,0.65,1,1,0,0.14,0,1,1,9,0,0,0,81,55,PhD,1,Science & Engineering,ACT,1,0
+C100044,2630,2630,1,6,0,0.0,1,0,0,0.2,0,0,0,8,0,0,1,29,2,Masters,2,Science & Engineering,ACT,1,0
+C100045,760,450,5,1,2,0.8,1,0,0,0.21,0,0,1,1,0,0,0,50,27,Bachelor,1,Science & Engineering,VIC,1,0
+C100046,2190,1520,3,5,0,0.69,3,0,0,0.46,3,0,0,4,1,0,0,34,7,Bachelor,1,Science & Engineering,NSW,1,0
+C100047,0,0,0,99,0,0.0,0,0,0,0.31,0,0,0,6,0,0,1,80,52,Bachelor,2,Law,Other AU,1,0
+C100048,230,230,1,11,0,0.0,0,0,0,0.08,0,0,1,1,1,0,0,34,7,Masters,1,Business & Economics,Other AU,1,0
+C100049,10760,3660,8,1,3,1.92,0,1,1,0.58,1,0,0,4,1,0,0,45,20,Bachelor,1,Law,ACT,1,1
+C100050,0,0,0,99,0,0.0,0,0,0,0.37,1,0,0,3,0,1,1,52,29,PhD,2,Science & Engineering,ACT,1,0
+C100051,8670,4630,7,3,0,1.4,5,1,0,0.54,0,0,1,9,0,1,1,44,22,PhD,2,Science & Engineering,NSW,1,1
+C100052,24550,8200,10,3,0,1.13,3,0,0,0.46,0,0,0,10,0,0,0,53,24,PhD,2,Law,NSW,1,0
+C100053,680,340,5,1,5,1.24,1,0,1,0.22,0,1,0,4,1,0,1,37,8,Bachelor,1,Science & Engineering,Other AU,1,1
+C100054,0,0,0,99,0,0.0,1,0,1,0.53,1,0,0,8,0,0,1,64,40,Masters,2,Business & Economics,NSW,1,0
+C100055,0,0,0,99,0,0.0,0,0,0,0.07,0,0,0,3,0,0,0,39,16,Bachelor,1,Arts & Social Sciences,NSW,1,0
+C100056,1960,810,6,2,0,0.84,1,1,1,0.21,0,0,0,6,0,0,0,71,48,Honours,2,Law,VIC,1,0
+C100057,0,0,0,99,0,0.0,1,0,1,0.09,1,0,0,9,0,0,0,41,18,Bachelor,1,Arts & Social Sciences,Other AU,1,0
+C100058,0,0,0,99,0,0.0,1,0,0,0.2,0,0,0,1,0,0,0,50,28,Masters,1,Science & Engineering,ACT,1,0
+C100059,0,0,0,99,0,0.0,1,0,0,0.08,0,0,0,3,0,1,0,63,38,Bachelor,3,Health & Medicine,Other AU,1,0
+C100060,5310,2370,7,3,0,1.2,0,1,0,0.51,0,1,0,6,0,0,3,34,11,Bachelor,1,Health & Medicine,NSW,1,1
+C100061,770,600,2,6,0,0.85,1,0,0,0.33,0,0,0,0,0,0,0,78,50,Bachelor,2,Law,Overseas,0,0
+C100062,7250,4040,6,2,0,1.07,1,1,0,0.57,0,0,1,0,0,0,0,41,13,Bachelor,1,Law,Overseas,0,0
+C100063,0,0,0,99,0,0.0,0,1,0,0.06,0,0,0,1,0,0,1,60,33,PhD,1,Business & Economics,NSW,1,0
+C100064,750,570,2,6,0,1.37,4,0,0,0.35,0,0,1,6,0,0,3,54,27,Honours,2,Science & Engineering,VIC,1,0
+C100065,1330,1010,2,5,0,1.19,0,1,0,0.34,0,0,0,10,0,0,1,52,25,Masters,1,Business & Economics,NSW,1,0
+C100066,0,0,0,99,0,0.0,0,0,0,0.36,0,1,0,10,0,0,1,32,7,Honours,1,Business & Economics,ACT,1,0
+C100067,0,0,0,99,0,0.0,0,0,0,0.0,0,0,1,0,0,0,1,73,51,Masters,1,Health & Medicine,Overseas,0,0
+C100068,4070,2330,5,5,0,0.44,1,1,0,0.36,0,0,0,3,1,0,0,66,41,Bachelor,1,Law,VIC,1,0
+C100069,8350,2820,8,0,2,0.92,1,1,0,0.23,0,0,1,7,0,0,1,47,24,Bachelor,1,Science & Engineering,Other AU,1,0
+C100070,370,150,7,3,0,2.69,3,0,1,0.68,0,0,1,6,0,0,1,45,20,Honours,2,Health & Medicine,Other AU,1,0
+C100071,840,490,4,3,0,0.68,0,0,0,0.29,0,1,0,6,0,0,0,49,22,Masters,1,Science & Engineering,ACT,1,0
+C100072,5310,2020,7,2,0,0.81,2,0,1,0.31,1,1,0,3,1,0,0,60,34,PhD,2,Law,NSW,1,0
+C100073,960,490,4,3,0,2.03,3,0,0,0.46,0,0,0,4,0,0,1,29,1,Bachelor,1,Science & Engineering,VIC,1,0
+C100074,1520,800,4,4,0,1.02,0,1,0,0.5,0,0,0,5,0,0,0,60,38,Bachelor,1,Science & Engineering,NSW,1,0
+C100075,1990,1020,4,4,0,0.57,0,1,0,0.31,0,0,0,7,0,0,1,35,12,Bachelor,1,Arts & Social Sciences,ACT,1,0
+C100076,4500,2410,5,6,0,0.48,1,0,0,0.16,1,1,1,7,0,0,0,72,45,Masters,1,Health & Medicine,Other AU,1,0
+C100077,230,190,2,2,0,0.1,0,0,0,0.19,0,0,0,1,0,0,1,43,21,Bachelor,3,Business & Economics,ACT,1,0
+C100078,0,0,0,99,0,0.0,0,0,0,0.14,0,0,0,6,0,0,0,75,49,PhD,1,Arts & Social Sciences,VIC,1,0
+C100079,0,0,0,99,0,0.0,0,0,0,0.13,0,0,1,6,0,0,1,70,41,Bachelor,1,Health & Medicine,ACT,1,0
+C100080,2220,1730,3,2,0,0.92,0,1,0,0.25,0,0,0,2,0,0,0,73,51,PhD,1,Science & Engineering,NSW,1,0
+C100081,0,0,0,99,0,0.0,0,0,0,0.0,1,0,0,1,1,1,0,50,27,PhD,2,Science & Engineering,VIC,1,0
+C100082,0,0,0,99,0,0.0,0,0,0,0.03,0,0,0,3,0,0,0,56,34,Bachelor,1,Business & Economics,ACT,1,0
+C100083,11400,6010,9,0,7,0.46,6,0,0,0.66,2,1,0,1,1,1,1,65,40,Masters,2,Arts & Social Sciences,NSW,1,1
+C100084,0,0,0,99,0,0.0,0,0,0,0.15,0,0,1,3,0,0,0,52,25,Bachelor,1,Arts & Social Sciences,NSW,1,0
+C100085,410,190,5,4,0,1.45,2,1,1,0.55,0,1,1,5,0,0,1,53,24,Masters,1,Arts & Social Sciences,ACT,1,1
+C100086,0,0,0,99,0,0.0,0,0,0,0.0,0,0,0,4,0,0,3,29,3,Bachelor,2,Health & Medicine,ACT,1,0
+C100087,1000,650,5,7,0,0.4,1,0,2,0.23,1,0,1,3,0,0,3,46,18,Masters,1,Arts & Social Sciences,ACT,1,0
+C100088,2440,1230,6,0,1,1.76,3,0,2,0.41,0,0,0,9,0,0,1,78,55,Bachelor,2,Science & Engineering,VIC,1,1
+C100089,1520,1020,3,3,0,0.33,0,0,0,0.3,1,0,1,9,0,1,2,52,28,Bachelor,1,Business & Economics,ACT,1,0
+C100090,4430,2340,6,5,0,1.21,0,0,2,0.47,0,1,0,5,1,0,0,46,22,Masters,1,Science & Engineering,ACT,1,0
+C100091,2260,1990,2,2,0,2.15,1,0,0,0.65,1,0,0,1,0,0,1,66,39,Honours,1,Arts & Social Sciences,ACT,1,0
+C100092,3330,1890,4,0,4,1.2,0,0,0,0.42,0,1,0,10,0,0,0,35,8,PhD,1,Business & Economics,Other AU,1,0
+C100093,5230,1950,8,1,8,2.76,2,0,0,0.57,1,1,0,9,0,0,1,38,11,Bachelor,1,Health & Medicine,ACT,1,0
+C100094,5400,990,15,2,0,0.73,4,1,0,0.39,1,0,0,10,0,0,0,38,14,PhD,1,Business & Economics,ACT,1,1
+C100095,2380,1180,4,1,3,1.55,1,1,2,0.29,0,1,0,9,0,1,1,54,27,PhD,1,Business & Economics,VIC,1,1
+C100096,0,0,0,99,0,0.0,2,1,0,0.32,0,0,0,2,0,0,3,47,21,Bachelor,1,Science & Engineering,NSW,1,0
+C100097,0,0,0,99,0,0.0,1,0,0,0.28,0,0,1,8,0,0,0,75,47,Bachelor,2,Business & Economics,ACT,1,0
+C100098,2730,1370,4,2,0,0.44,3,0,1,0.0,0,0,1,3,0,1,0,40,17,Bachelor,1,Law,NSW,1,0
+C100099,0,0,0,99,0,0.0,0,0,0,0.52,0,0,1,10,0,0,2,39,16,Bachelor,3,Science & Engineering,NSW,1,0
+C100100,0,0,0,99,0,0.0,1,1,0,0.2,0,0,0,4,0,0,0,36,9,Bachelor,1,Law,ACT,1,0
