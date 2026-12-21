@@ -25,8 +25,9 @@ Artefacts:
 8. **Ranked prospect list**: ensemble score, rank, A/B/C/D tier, top three drivers per person, and actual outcome for back-checking; written to `anu_propensity_demo_scored.csv`.  
 9. **Closing section** on what the demo does and does not show, and the suggested next step.  
 
-# Verified results from an initial test run
+# Verified results from initial test runs
 
+## First test
 | **Model** | **AUC-ROC** | **AUC-PR** | **Precision@10** | **Lift@10** |
 |---|---|---|---|---|
 | Baseline (largest gift) | 0.71 | 0.29 | 0.3 | 2.0 |
@@ -38,6 +39,17 @@ Artefacts:
 - Tier D (bottom 50) held only 3.  
 - Logistic regression wins here because the synthetic signal is additive and there are only 100 rows.  
 - The notebook says so explicitly, so stakeholders don't read it as "boosting doesn't work".  
+
+## Google Colab runs
+| **Model** | **AUC-ROC** | **AUC-PR** | **Precision@10** | **Lift@10** |
+|---|---|---|---|---|
+| Baseline (largest gift) | 0.82 | 0.46 | 0.6 | 4.0 |
+| Regularised logistic regression | 0.91 | 0.67 | 0.7 | 4.7 |
+| LightGBM (fallback, see below) | 0.88 | 0.44 | 0.4 | 2.7 |
+| XGBoost | 0.89 | 0.48 | 0.5 | 3.3 | 
+  
+- Tiers A and B (top 25) capture 13 of the 15 eventual major donors.  
+- Tier D (bottom 50) holds none.  
 
 Two things to be aware of:
 
